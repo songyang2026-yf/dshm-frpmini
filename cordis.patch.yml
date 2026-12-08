@@ -1,0 +1,6 @@
+# dshm-frpmini bundle patch
+# 纯 JS frp 客户端：读 ~/.dsh/dsh-console-tunnel.auto.json，连云端 frps，
+# 把公网流量转到 127.0.0.1:8899（DSH 控制台的 LAN 服务）。
+- insert:
+    - id: dshm-frpmini
+      name: './lib/index.js'

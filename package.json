@@ -1,0 +1,32 @@
+{
+  "name": "dshm-frpmini",
+  "version": "0.1.0",
+  "description": "纯 JS 的 frp 客户端（宿主侧插件）：在 HarmonyOS 上为 DSH 控制台提供公网隧道，无需原生二进制",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "frp",
+    "tunnel",
+    "harmonyos",
+    "openharmony"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
