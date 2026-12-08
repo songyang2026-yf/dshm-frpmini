@@ -1,5 +1,7 @@
 # dshm-frpmini
 
+[English](README.en.md) | 中文
+
 纯 JS 的 frp 客户端（DSH 宿主侧插件）。在 HarmonyOS 上为 [DSH 控制台（dsh-console-hm）](https://www.npmjs.com/package/dsh-console-hm) 提供**公网隧道**，不依赖任何原生二进制。
 
 > 一句话：鸿蒙跑不了 frpc，这个插件用 Node 在宿主进程里把 frp 客户端协议重新实现了一遍。
